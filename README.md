@@ -1,5 +1,5 @@
 # Hi there👋! I am Utsha Samanta!
-🏫 I am a 4th year computer science student at the University of Alberta<br>🏢 Previously a SWE Intern at SAP<br>🧑‍💻 Interested in all things backend, systems, infrastructure, AI, and cloud!<br>🔗 Checkout my website for more: utshasamanta.com
+🏫 I am a 4th year computer science student at the University of Alberta<br>🏢 Previously a SWE Intern at SAP<br>🧑‍💻 Interested in all things backend, systems, infrastructure, AI, and cloud!<br>🔗 Checkout my website for more: [utshasamanta.com](https://utshasamanta.com/)
 
 
 <picture>
